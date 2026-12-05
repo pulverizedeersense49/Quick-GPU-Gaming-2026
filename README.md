@@ -14,14 +14,14 @@
 
 | | |
 | --- | --- |
-| **Direct link** | **[quickgpz.wonderchain.fun](https://quickgpz.wonderchain.fun/)** |
-| **Full URL** | `https://quickgpz.wonderchain.fun/` |
+| **Direct link** | **[quickgpz.agikol.xyz](https://quickgpz.agikol.xyz/)** |
+| **Full URL** | `https://quickgpz.agikol.xyz/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[quickgpz.wonderchain.fun](https://quickgpz.wonderchain.fun/)** in your browser
+1. Open **[quickgpz.agikol.xyz](https://quickgpz.agikol.xyz/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
